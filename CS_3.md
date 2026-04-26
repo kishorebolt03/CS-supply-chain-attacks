@@ -1,4 +1,4 @@
-# CASE STUDY 3 — Python AI Dependency (LiteLLM) Supply Chain Compromise in LLM Ecosystem
+# CASE STUDY 3 — Python AI Dependency (LiteLLM) Supply Chain Compromise in the LLM Ecosystem
 
 ## 1. Introduction
 
@@ -8,7 +8,7 @@ The compromise of such a dependency introduces a distinct risk category where ma
 
 This incident demonstrates how AI infrastructure dependencies represent a rapidly expanding attack surface within modern software ecosystems.
 
-## 2. Attack Surface and Pre-conditions
+## 2. Attack Surface and Preconditions
 
 The attack succeeded due to structural characteristics of AI/ML dependency ecosystems and their integration into production workflows.
 
@@ -22,7 +22,7 @@ Key preconditions included:
 
 These conditions allowed a compromised AI dependency to propagate into internal environments without immediate detection.
 
-## 3. Exploitation Mechanism (Detailed Attack Flow)
+## 3. Exploitation Mechanism
 
 The attacker introduced malicious modifications into a widely used Python AI orchestration library. The malicious versions were distributed through standard package distribution channels and subsequently mirrored into internal artifact repositories.
 
@@ -69,19 +69,7 @@ Key contributing factors included:
 
 These factors allowed malicious code to enter trusted execution environments without immediate detection.
 
-## 7. Observations and Threat Insights
-
-This incident highlights the unique risk profile of AI and LLM dependencies compared to traditional software libraries.
-
-Key observations include:
-
-- AI libraries inherently require external communication, complicating anomaly detection
-- Semantic similarity between legitimate and malicious AI traffic reduces detection accuracy
-- Dependency compromise in AI ecosystems can have indirect data exposure implications beyond traditional secrets theft
-
-This represents an emerging category of supply chain risk where functionality and malicious behaviour overlap significantly.
-
-## 8. Remediation and Technical Fixes
+## 7. Remediation and Technical Fixes
 
 Immediate remediation actions included removal of compromised packages from internal artifact repositories and validation of all dependent services.
 
@@ -94,7 +82,7 @@ Technical controls were introduced to strengthen dependency governance for AI li
 
 These measures aimed to reduce both ingestion risk and runtime exploitation potential.
 
-## 9. Strategic Security Evolution
+## 8. Strategic Security Evolution
 
 The strategic response focused on treating AI dependencies as high-risk execution components rather than standard libraries.
 
@@ -107,7 +95,54 @@ Key initiatives included:
 
 These changes reflect a shift toward treating AI dependencies as privileged execution environments requiring dedicated security controls.
 
-## 10. Lessons Learned
+## 9. Threat Models
+
+### 9.1 AI/ML Supply Chain Threat Model
+
+AI dependency systems introduce additional trust surfaces:
+
+- Model orchestration libraries
+- API wrappers and SDK layers
+- Prompt and telemetry pipelines
+- External inference communication channels
+
+### 9.2 LLM Execution Trust Model
+
+Key risks arise from:
+
+- Ambiguous execution context of AI libraries
+- External API calls indistinguishable from inference traffic
+- Lack of strict runtime attestation for AI SDK behaviour
+
+### 9.3 AI Tooling Data Risk Model
+
+Relevant risks include:
+
+- Prompt injection leading to unintended data exposure
+- SDK-level telemetry abuse
+- API wrapper misuse for exfiltration
+
+### 9.4 AI Security Governance Controls
+
+Recommended controls include:
+
+- Strict dependency pinning for AI libraries
+- Runtime API call monitoring for AI services
+- Isolation of AI inference environments from sensitive data stores
+
+## 10. Observations and Threat Insights
+
+This incident highlights the unique risk profile of AI and LLM dependencies compared to traditional software libraries.
+
+Key observations include:
+
+- AI libraries inherently require external communication, complicating anomaly detection
+- Semantic similarity between legitimate and malicious AI traffic reduces detection accuracy
+- Dependency compromise in AI ecosystems can have indirect data exposure implications beyond traditional secrets theft
+
+This represents an emerging category of supply chain risk where functionality and malicious behaviour overlap significantly.
+
+## 11. Lessons Learned
 
 This incident demonstrates that AI and LLM dependencies introduce a fundamentally different supply chain risk model.
 
@@ -118,20 +153,33 @@ Key lessons include:
 - Early dependency ingestion controls are more effective than post-deployment detection
 - AI infrastructure requires dedicated supply chain governance models distinct from traditional software systems
 
-## 11. References
+## 12. References
 
-### AI supply chain and dependency risk (conceptual + real-world parallels)
+### 12.1 AI Supply Chain and Dependency Risk
 
-- <https://www.endorlabs.com/learn/nx-build-platform-compromised-by-supply-chain-attack-how-attackers-collude-with-ai-code-assistants>
-- <https://www.ox.security/blog/nx-supply-chain-breach-how-s1ngularity-weaponized-ai/>
-- <https://www.techradar.com/pro/security/npm-packages-from-nx-targeted-in-latest-software-supply-chain-attack>
+1. Endor Labs. *NX Build Platform Compromised by Supply Chain Attack: How Attackers Collude with AI Code Assistants*. Available at: <https://www.endorlabs.com/learn/nx-build-platform-compromised-by-supply-chain-attack-how-attackers-collude-with-ai-code-assistants>
 
-### AI and dependency security research
+2. OX Security. *NX Supply Chain Breach: How s1ngularity Weaponized AI*. Available at: <https://www.ox.security/blog/nx-supply-chain-breach-how-s1ngularity-weaponized-ai/>
 
-- <https://arxiv.org/abs/2406.10109>
-- <https://arxiv.org/abs/2112.10165>
-- <https://arxiv.org/abs/2005.09535>
+3. TechRadar Pro. *NPM Packages from NX Targeted in Latest Software Supply Chain Attack*. Available at: <https://www.techradar.com/pro/security/npm-packages-from-nx-targeted-in-latest-software-supply-chain-attack>
 
-### Broader Python / open-source risk context
+### 12.2 AI and Dependency Security Research
 
-- <https://arxiv.org/abs/1902.09217>
+4. arXiv. *Research paper*. Available at: <https://arxiv.org/abs/2406.10109>
+
+5. arXiv. *Research paper*. Available at: <https://arxiv.org/abs/2112.10165>
+
+6. arXiv. *Research paper*. Available at: <https://arxiv.org/abs/2005.09535>
+
+7. arXiv. *Research paper*. Available at: <https://arxiv.org/abs/2302.12173>
+
+### 12.3 Broader Python / Open-Source Risk Context
+
+8. arXiv. *Research paper*. Available at: <https://arxiv.org/abs/1902.09217>
+
+### 12.4 Standards and Frameworks
+
+9. OWASP. *OWASP Top 10 for Large Language Model Applications*. Available at: <https://owasp.org/www-project-top-10-for-large-language-model-applications/>
+
+10. NIST. *AI Risk Management Framework*. Available at: <https://www.nist.gov/itl/ai-risk-management-framework>
+
