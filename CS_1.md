@@ -188,32 +188,31 @@ Key lessons include:
 
 Primary incident reports & postmortems
 
-https://nx.dev/blog/s1ngularity-postmortem
-https://github.com/nrwl/nx/security/advisories
-https://www.exiger.com/perspectives/nx-software-supply-chain-compromise/
-https://www.kaspersky.co.uk/blog/nx-build-s1ngularity-supply-chain-attack/29435/
-https://www.ox.security/blog/nx-supply-chain-breach-how-s1ngularity-weaponized-ai/
+- https://nx.dev/blog/s1ngularity-postmortem
+- https://github.com/nrwl/nx/security/advisories
+- https://www.exiger.com/perspectives/nx-software-supply-chain-compromise/
+- https://www.kaspersky.co.uk/blog/nx-build-s1ngularity-supply-chain-attack/29435/
+- https://www.ox.security/blog/nx-supply-chain-breach-how-s1ngularity-weaponized-ai/
 
 Technical analysis & security reporting
 
-https://www.techradar.com/pro/security/npm-packages-from-nx-targeted-in-latest-software-supply-chain-attack
-https://cloudsmith.com/blog/nx-npm-supply-chain-attack
-https://www.endorlabs.com/learn/nx-build-platform-compromised-by-supply-chain-attack—how-attackers-collude-with-ai-code-assistants
+- https://www.techradar.com/pro/security/npm-packages-from-nx-targeted-in-latest-software-supply-chain-attack
+- https://cloudsmith.com/blog/nx-npm-supply-chain-attack
+- https://www.endorlabs.com/learn/nx-build-platform-compromised-by-supply-chain-attack—how-attackers-collude-with-ai-code-assistants
+- https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-stride
+- https://slsa.dev/spec/v1.0/terminology
+- https://slsa.dev/spec/v1.0/
+- https://attack.mitre.org/
 
 Community / incident discussions
 
-https://www.reddit.com/r/programming/comments/1n17fsz
-https://www.reddit.com/r/devops/comments/1n1l2m2
-https://www.reddit.com/r/webdev/comments/1n1ic54
+- https://www.reddit.com/r/programming/comments/1n17fsz
+- https://www.reddit.com/r/devops/comments/1n1l2m2
+- https://www.reddit.com/r/webdev/comments/1n1ic54
 
 Academic grounding (supply chain attacks)
 
-https://arxiv.org/abs/1902.09217
-https://arxiv.org/abs/2005.09535
-https://arxiv.org/abs/2112.10165
-https://arxiv.org/abs/2406.10109
-
-https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-stride
-https://slsa.dev/spec/v1.0/terminology
-https://slsa.dev/spec/v1.0/
-https://attack.mitre.org/
+- https://arxiv.org/abs/1902.09217
+- https://arxiv.org/abs/2005.09535
+- https://arxiv.org/abs/2112.10165
+- https://arxiv.org/abs/2406.10109
