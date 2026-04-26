@@ -96,7 +96,57 @@ This represents a shift from infrastructure-centric attacks to developer-centric
 
 ---
 
-## 8. REMEDIATION AND TECHNICAL FIXES
+## 8. THREAT MODEL (STRIDE CLASSIFICATION)
+
+This system can be analyzed using STRIDE to formalize adversarial behavior in supply chain environments.
+
+- **Spoofing**: Compromised or impersonated package maintainer accounts  
+- **Tampering**: Modification of package lifecycle scripts or build artifacts  
+- **Repudiation**: Lack of verifiable provenance for published packages  
+- **Information Disclosure**: Credential and token exposure from developer endpoints  
+- **Denial of Service**: Potential disruption via poisoned dependency updates  
+- **Elevation of Privilege**: Execution of install scripts in privileged developer contexts  
+
+---
+
+## 13. TRUST BOUNDARIES
+
+Key trust boundaries identified in this system:
+
+- Package registry → local machine execution boundary
+- Developer machine → CI/CD credential boundary
+- Build-time execution → runtime application execution boundary
+
+Security failure occurs when unverified external code crosses into privileged local execution without sandboxing or attestation.
+
+---
+
+## 14. CONTROL MAPPING (SLSA FRAMEWORK)
+
+The following SLSA controls are relevant:
+
+- **SLSA Level 1**: Scripted builds (current baseline risk state)
+- **SLSA Level 2**: Version-controlled build scripts with provenance
+- **SLSA Level 3**: Hardened CI environments with isolated builds and signed provenance
+
+Key missing control in this case:
+- Build provenance attestation
+- Isolated build execution environments
+
+---
+
+## 15. MITRE ATT&CK MAPPING
+
+Relevant techniques:
+
+- T1195.002 — Supply Chain Compromise: Software Dependencies
+- T1059 — Command and Scripting Interpreter
+- T1552 — Unsecured Credentials
+- T1078 — Valid Accounts
+
+---
+
+## 9. REMEDIATION AND TECHNICAL FIXES
 
 Immediate remediation actions focused on containment and credential security. Compromised credentials were rotated, and affected systems were validated for persistence or lateral movement.
 
@@ -106,7 +156,7 @@ These changes aimed to improve visibility into behaviours that occur during depe
 
 ---
 
-## 9. STRATEGIC SECURITY EVOLUTION
+## 10. STRATEGIC SECURITY EVOLUTION
 
 Following this incident, a broader architectural shift was initiated to reduce trust placed in external dependencies during installation.
 
@@ -121,7 +171,7 @@ The goal of these changes is to decouple dependency installation from direct hos
 
 ---
 
-## 10. LESSONS LEARNED
+## 11. LESSONS LEARNED
 
 This incident demonstrates that modern software supply chain risk is fundamentally a trust problem rather than a purely technical vulnerability.
 
@@ -134,7 +184,7 @@ Key lessons include:
 
 ---
 
-## 11. REFERENCES
+## 12. REFERENCES
 
 Primary incident reports & postmortems
 
@@ -162,3 +212,8 @@ https://arxiv.org/abs/1902.09217
 https://arxiv.org/abs/2005.09535
 https://arxiv.org/abs/2112.10165
 https://arxiv.org/abs/2406.10109
+
+https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-stride
+https://slsa.dev/spec/v1.0/terminology
+https://slsa.dev/spec/v1.0/
+https://attack.mitre.org/
